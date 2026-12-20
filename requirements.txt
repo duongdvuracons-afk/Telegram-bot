@@ -1,0 +1,1 @@
+# Bot chỉ dùng thư viện có sẵn của Python, không cần cài thêm gì.
